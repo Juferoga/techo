@@ -1,0 +1,15 @@
+*
+!.dockerignore
+!.env.example
+!.github/workflows/ci.yml
+!.gitignore
+!.gitmodules
+!Dockerfile
+!LICENSE
+!PATRONES.md
+!README.md
+!arquitectura/**/*.md
+!brain/**/*.md
+!contratos/**/*.md
+!contratos/**/*.json
+!tests/*.py

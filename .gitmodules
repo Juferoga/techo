@@ -1,0 +1,4 @@
+[submodule ".ud-manual-marca"]
+	path = .ud-manual-marca
+	url = https://github.com/Juferoga/ud-manual-marca.git
+	shallow = true
